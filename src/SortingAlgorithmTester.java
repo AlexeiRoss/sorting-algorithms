@@ -1,6 +1,6 @@
 import java.util.Random;
 
-public class sortingAlgorithmTester
+public class SortingAlgorithmTester
 {
     private final static int MAX_VALUE = 100;
     public static void main(String[] args)
